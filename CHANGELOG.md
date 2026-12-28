@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.0](https://github.com/marcelomiyake/prompt-dialect/compare/v1.2.1...v1.3.0) (2026-12-28)
+
+
+### Features
+
+* **guides:** add the Opus 5.6 and Sonnet 5.6 guides ([#24](https://github.com/marcelomiyake/prompt-dialect/issues/24)) ([1da6c45](https://github.com/marcelomiyake/prompt-dialect/commit/1da6c455c008ddbf5c1de0d5e38e05047120f965))
+
 ## [1.2.1](https://github.com/marcelomiyake/prompt-dialect/compare/v1.2.0...v1.2.1) (2026-11-09)
 
 
