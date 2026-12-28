@@ -782,6 +782,24 @@ var GENERAL_GUIDE = {
 };
 var MODEL_GUIDES = [
   {
+    id: "opus-5-6",
+    title: "Prompting Claude Opus 5.6",
+    source: `${DOCS}/prompting-claude-opus-5-6`,
+    families: ["opus"],
+    version: "5.6",
+    // Its page builds on the Opus 5.5 one, so the advice there that still applies is repeated here.
+    guidelines: [
+      "State the whole goal and the completion condition up front, and list the parts of a long task as a checklist so a progress report is not mistaken for the end.",
+      "Ask for its plan in a sentence or two before it starts, then a short update when it begins a major part, changes the plan, or launches something slow.",
+      "Ask it to finish what you asked for and report minor side effects instead of stopping, and name the steps that do need your approval.",
+      "When tests, builds, or scripts are slow, ask it to split them into independent parts and run those at the same time, while still running every check.",
+      "It writes concisely: for a document that must be the full record, such as an audit, say that no point may be left out and set no length target; for a strict word limit, ask it to aim for about 70% of it.",
+      "It keeps webpages and illustrations simple unless asked: say when you want them to look more polished, and name the specific styles to avoid.",
+      "When you ask how long work will take, say so if people will do it; it usually assumes that it does the work itself.",
+      'Drop "think carefully" lines, since effort controls its thinking, and do not ask it to write out its reasoning; ask for a short explanation of the answer instead.'
+    ]
+  },
+  {
     id: "opus-5-5",
     title: "Prompting Claude Opus 5.5",
     source: `${DOCS}/prompting-claude-opus-5-5`,
@@ -827,6 +845,23 @@ var MODEL_GUIDES = [
       "It spawns few subagents on its own: say when to fan out across files or items in parallel, and when to work directly.",
       'For frontend or design work, give a concrete direction (palette hexes, typefaces, layout) or ask for a few directions to choose from first; "not cream" only swaps its default palette for another fixed one.',
       'For a code review, ask for every finding with its confidence and severity; "only high-severity" or "do not nitpick" makes it drop real bugs.'
+    ]
+  },
+  {
+    id: "sonnet-5-6",
+    title: "Prompting Claude Sonnet 5.6",
+    source: `${DOCS}/prompting-claude-sonnet-5-6`,
+    families: ["sonnet"],
+    version: "5.6",
+    guidelines: [
+      "Ask it to finish the whole task before replying, to pick the most sensible option when a detail is unclear and say what it chose, and to stop only before a step that is risky or hard to undo.",
+      "Ask for the smallest change that fully does the job, with any other change or message suggested instead of made; for a question, ask for an answer that changes nothing.",
+      "Name the check to run before it reports a change done (the tests, type-checker, or build); at lower effort it checks its work less.",
+      "Ask for its plan in a sentence or two before the first tool call, then a short update at each major new part, change of plan, or slow step.",
+      "Ask for a final report that covers every change and anything important that failed, was assumed, or was not read or tested, without the routine steps.",
+      "For web research, ask it to run a few searches at a time and to answer once each part of the question has a good source; when the answer is hard to find, leave out time limits, which make it stop early.",
+      "It follows formatting rules very closely, so give only the ones you mean: a request for minimal Markdown leaves almost no lists.",
+      "Do not ask it to write out its reasoning in the reply; ask for a short explanation of the result instead."
     ]
   },
   {
